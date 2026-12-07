@@ -1,0 +1,8 @@
+C:/master/an2/vr/MarbleRushAR/.utmp/RelWithDebInfo/2k234n2m/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/master/an2/vr/MarbleRushAR/.utmp/RelWithDebInfo/2k234n2m/arm64-v8a/CMakeFiles/rebuild_cache.dir
+C:/master/an2/vr/MarbleRushAR/.utmp/RelWithDebInfo/2k234n2m/arm64-v8a/GameActivity/CMakeFiles/game.dir
+C:/master/an2/vr/MarbleRushAR/.utmp/RelWithDebInfo/2k234n2m/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+C:/master/an2/vr/MarbleRushAR/.utmp/RelWithDebInfo/2k234n2m/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir
+C:/master/an2/vr/MarbleRushAR/.utmp/RelWithDebInfo/2k234n2m/arm64-v8a/FramePacing/CMakeFiles/swappywrapper.dir
+C:/master/an2/vr/MarbleRushAR/.utmp/RelWithDebInfo/2k234n2m/arm64-v8a/FramePacing/CMakeFiles/edit_cache.dir
+C:/master/an2/vr/MarbleRushAR/.utmp/RelWithDebInfo/2k234n2m/arm64-v8a/FramePacing/CMakeFiles/rebuild_cache.dir

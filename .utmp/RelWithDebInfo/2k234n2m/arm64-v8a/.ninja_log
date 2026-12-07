@@ -1,0 +1,12 @@
+# ninja log v5
+78	484	8183445127051629	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	1d8224e8599dd141
+487	790	8183445129573348	C:/master/an2/vr/MarbleRushAR/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/2k234n2m/obj/arm64-v8a/libswappywrapper.so	4ba610a04e82f86f
+28	1736	8183445139500887	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	a031d03c3baa229d
+37	1754	8183445139635386	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	180f358944b055eb
+10	1919	8183445140364219	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	e7780d6f2c471045
+67	1996	8183445142087190	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	f5349459786efb15
+20	2087	8183445142985985	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	81a348a7a846f81b
+55	2920	8183445151336668	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	2332ec862cacce94
+46	3092	8183445152479303	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	e27d86a51c58e257
+1	3940	8183445161074372	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	af37cd10db8de11b
+3941	4310	8183445165006686	C:/master/an2/vr/MarbleRushAR/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/2k234n2m/obj/arm64-v8a/libgame.so	e37f5eb6b2ed1548
